@@ -9,3 +9,4 @@ Think about how you can use it to specify configuration for your
 * Meteor apps
 * Meteor packages
 * compiler requirements
+* ...and much, much more!
