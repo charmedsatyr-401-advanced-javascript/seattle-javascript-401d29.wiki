@@ -3,7 +3,7 @@ Buffers are streams of binary data.
 
 The Node.js `buffers` module provides a way of handling streams of binary data.
 
-The `Buffer` object is a global object in Node.js, and it is not necessary to import it using the require keyword. 
+The `Buffer` object is a global object in Node.js, and it is not necessary to import it using the `require` keyword. 
 
 It was introduced to make it possible to interact with octet streams in the context of things like TCP streams and file system operations.
 
