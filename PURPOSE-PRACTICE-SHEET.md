@@ -13,7 +13,7 @@ Teaching or able to perform well, feeling unfettered. Always traveling.
 I worry that I will disappoint others or be forced into a role I don't want.
 ##### 5. Why do I do the work I do?
 
-Coding pays well and provides intellectual challenge without requiring me to be an extrovert. It can be done remotely.
+Coding pays well and provides intellectual challenge without requiring me to be an extrovert. It doesn't require attachment to one place.
 ##### 6. Why do I live where I live?
 
 I wanted to be in an urban environment between an ocean and the mountains; tech industry. But I move frequently.
