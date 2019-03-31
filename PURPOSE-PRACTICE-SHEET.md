@@ -49,6 +49,7 @@ I am shy. People are kind.
 1. New experiences > comfort
 1. Expertise > social status
 1. Creativity > popularity
+1. Kindness > winning
 
 ### 3. MAKE ROOM FOR WHAT YOU LOVE
 #### Maximize
