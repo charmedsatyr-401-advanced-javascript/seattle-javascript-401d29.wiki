@@ -19,13 +19,13 @@ Coding pays well and provides intellectual challenge without requiring me to be 
 I wanted to be in an urban environment between an ocean and the mountains; tech industry. But I move frequently. I'm a rambler.
 ##### 7. Why do I buy what I buy?
 
-My regular bills are spare or charitable contributions. I spend a lot of money traveling and on experiences.
+My regular bills are spare or charitable contributions. I spend a lot of money traveling and on experiences and education.
 ##### 8. Why do I long for what I long for?
 
-Options, independence, mastery, stories.
+Options, independence, mastery, stories. Things that will matter tomorrow.
 ##### 9. Why do I read and watch what I do?
 
-I tend to stick with the classics or media that explores issues I've been thinking about.
+I tend to stick with the classics or media that explores issues I've gotten stuck thinking about.
 ##### 10. Why do I admire whom I admire?
 
 They have achieved a level of independence and mastery.
