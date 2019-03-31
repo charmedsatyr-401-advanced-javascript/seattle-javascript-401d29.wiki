@@ -16,7 +16,7 @@ I worry that I will disappoint others or be forced into a role I don't want.
 Coding pays well and provides intellectual challenge without requiring me to be an extrovert. It doesn't require attachment to one place.
 ##### 6. Why do I live where I live?
 
-I wanted to be in an urban environment between an ocean and the mountains; tech industry. But I move frequently.
+I wanted to be in an urban environment between an ocean and the mountains; tech industry. But I move frequently. I'm a rambler.
 ##### 7. Why do I buy what I buy?
 
 My regular bills are spare or charitable contributions. I spend a lot of money traveling and on experiences.
