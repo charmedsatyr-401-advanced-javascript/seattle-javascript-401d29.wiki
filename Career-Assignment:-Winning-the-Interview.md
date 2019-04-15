@@ -1,7 +1,7 @@
 ### Lessons learned
 
 ##### Jobs don't always match the advertising
-I have tried to be conscientious with my own and recruiters' time by applying mostly for jobs that fit my skill set. However that's not actually the best strategy.
+I have tried to be conscientious with my own and recruiters' time by applying mostly for jobs that fit my skill set. However, that's not actually the best strategy.
 
 ##### Try to figure out what the people who work at a place are like in advance
 I am pretty good about learning about the company's work and space before an interview. I need to get better at learning about the culture in advance, including twitter-stalking employees and learning their interests and how they present themselves. (Not joking.)
