@@ -1,6 +1,6 @@
 ### The Tailor's Insertion Sort
 
-Inserting items one by one into the right spot in a sorted array *does* seem inefficient. However, I enjoyed the tailor's tale because it gave an example of a use case for this inefficient sort.
+Inserting items in order one by one from a group of unsorted items at the end of a structure into the right spot in a sorted beginning subset *does* seem inefficient. However, I enjoyed the tailor's tale because it gave an example of a use case for this inefficient sort.
 
 Nonetheless, the insertion sort is still only good for a small quantity of items, even in the tailor's case.
 
