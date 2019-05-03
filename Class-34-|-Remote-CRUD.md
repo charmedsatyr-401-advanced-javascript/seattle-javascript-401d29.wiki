@@ -1,1 +1,6 @@
-here
+### Remote Crud
+One thing we haven't talked about that's illustrated in the Reddit example is the distinction between container and presentational components, sometimes called "smart" and "dumb" components. Dan Abramov switched away from the smart/dumb nomenclature a couple years ago because container/presentational better reflects the components' tasks.
+
+The idea is that you probably don't want all of your components to handle business logic. Instead, you'll want some container, possibly class components to handle business logic and pass props to simple, maybe functional components. The presentational components are very important: they package a view in a particular way and have CSS. You should probably not be styling the place where all your business logic lives because you'd rather each component have a more restricted set of responsibilities.
+
+In Redux with this pattern, you're likely to map state and props to your container components and less likely to map it to presentational components.
