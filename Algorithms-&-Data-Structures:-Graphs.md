@@ -1,0 +1,6 @@
+### Graphs
+I was not able to submit an entry to the Canvas assignment because it was locked prematurely, but I read about graphs. In one sense, they are elementary. We have all connected the dots literally or figuratively, and graphs are often lines connected by dots. However, by introducing directionality and constraints to graphs, we can create rich data structures.
+
+I heard somewhere that graph theory was founded in1736 when Leonard Euler began considering the ways to traverse the bridges of Königsberg. If I recall correctly, there were seven bridges, and Euler wanted to find a way to traverse all seven without crossing one twice. (The arrangement of Königsberg made this an interesting problem.)
+
+Personally, the example of a graph that springs first to mind is a UML diagram. Each component of our projects has a particular flow or export that connects it with other components, sometimes in a cyclic and sometimes in an acyclic way. This week, we will probably learn to write algorithms that will allow us to traverse our UML diagrams.
